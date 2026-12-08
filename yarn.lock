@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@agility/app-sdk@^2.1.0":
-  version "2.1.0"
-  resolved "https://registry.yarnpkg.com/@agility/app-sdk/-/app-sdk-2.1.0.tgz#b290e0c56f5385a6071f8c282c7d5f103d0d0788"
-  integrity sha512-MahKLmtAPCneAVbBmrAJZcRnGQ2TMHBdH9xcCeYXdRJX5nqwXyECT22jGS6wy4MbpxHK80X2w6nq6J3rpyUc/g==
+"@agility/app-sdk@2.6.0":
+  version "2.6.0"
+  resolved "https://registry.yarnpkg.com/@agility/app-sdk/-/app-sdk-2.6.0.tgz#610679b4d45d00ed46ef8e8f49d4d45667d708b3"
+  integrity sha512-73w5/m7qVYH67VKoFR7HM7ytnjXVwv7h1ysMSBB/HzMRdPSGtvn2Y3UsgWik896HGoYS2TEWLODtyQTnYA8a9g==
 
 "@agility/management-sdk@^0.1.31":
   version "0.1.31"

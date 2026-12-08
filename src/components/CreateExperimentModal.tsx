@@ -640,7 +640,7 @@ export const CreateExperimentModal = ({ experimentKey, postHogProjectId, postHog
 							<svg className="w-4 h-4 text-gray-400 cursor-help" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 								<path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
 							</svg>
-							<div className="absolute left-0 bottom-full mb-2 hidden group-hover:block w-64 p-2 bg-gray-900 text-white text-xs rounded-lg shadow-lg z-10">
+							<div className="absolute left-0 bottom-full mb-2 hidden group-hover:block w-64 p-2 bg-tooltip text-white text-xs rounded-lg shadow-lg z-10">
 								Choose based on what you're testing. Product experiments track identified users across sessions. Web experiments focus on page-level metrics.
 							</div>
 						</div>
@@ -713,7 +713,7 @@ export const CreateExperimentModal = ({ experimentKey, postHogProjectId, postHog
 										<div className="flex items-center gap-1 mt-2">
 											{metric.funnel_steps.map((step, i) => (
 												<span key={i} className="flex items-center">
-													<span className="text-xs text-gray-600 bg-white px-2 py-0.5 rounded border">{step}</span>
+													<span className="text-xs text-gray-600 bg-surface px-2 py-0.5 rounded border">{step}</span>
 													{i < metric.funnel_steps!.length - 1 && (
 														<svg className="w-4 h-4 mx-1 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 															<path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -744,7 +744,7 @@ export const CreateExperimentModal = ({ experimentKey, postHogProjectId, postHog
 
 					{/* Add metric form */}
 					{showAddMetric && (
-						<div className="mt-3 p-4 border-2 border-dashed border-gray-200 rounded-lg bg-white space-y-4">
+						<div className="mt-3 p-4 border-2 border-dashed border-gray-200 rounded-lg bg-surface space-y-4">
 							<div>
 								<label className="block text-xs font-medium text-gray-600 mb-1">Metric Name</label>
 								<input
@@ -1022,7 +1022,7 @@ export const CreateExperimentModal = ({ experimentKey, postHogProjectId, postHog
 		<div className="border-t border-gray-200 px-6 py-4 bg-gray-50 flex justify-between">
 			<button
 				onClick={onCancel}
-				className="px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-lg hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500"
+				className="px-4 py-2 text-sm font-medium text-gray-700 bg-surface border border-gray-300 rounded-lg hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500"
 			>
 				Cancel
 			</button>

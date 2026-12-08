@@ -472,7 +472,7 @@ export const CreateExperiment = ({ experimentKey, postHogProjectId, postHogAPIKe
 
 				{/* Add metric form */}
 				{showAddMetric && (
-					<div className="mt-2 p-3 border border-gray-200 rounded-md bg-white space-y-3">
+					<div className="mt-2 p-3 border border-gray-200 rounded-md bg-surface space-y-3">
 						<div>
 							<label className="block text-[10px] font-medium text-gray-600 mb-1">Metric Name</label>
 							<input

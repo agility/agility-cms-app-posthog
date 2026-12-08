@@ -13,7 +13,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@agility/app-sdk": "^2.1.0",
+    "@agility/app-sdk": "2.6.0",
     "@agility/management-sdk": "^0.1.31",
     "@agility/plenum-ui": "^1.3.42",
     "@analytics/google-analytics": "^1.0.5",
