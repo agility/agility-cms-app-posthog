@@ -16,7 +16,7 @@ export function DashboardSkeleton() {
 			{/* Summary Stats */}
 			<div className="grid grid-cols-2 md:grid-cols-4 gap-4">
 				{[...Array(4)].map((_, i) => (
-					<div key={i} className="bg-white border border-gray-200 rounded-lg p-4">
+					<div key={i} className="bg-surface border border-gray-200 rounded-lg p-4">
 						<div className="flex items-center gap-2 mb-2">
 							<div className="w-5 h-5 bg-gray-200 rounded" />
 							<div className="h-4 w-24 bg-gray-200 rounded" />
@@ -27,7 +27,7 @@ export function DashboardSkeleton() {
 			</div>
 
 			{/* Page Views Trend */}
-			<div className="bg-white border border-gray-200 rounded-lg p-4">
+			<div className="bg-surface border border-gray-200 rounded-lg p-4">
 				<div className="h-6 w-40 bg-gray-200 rounded mb-4" />
 				<div className="h-48 flex items-end gap-1">
 					{[...Array(30)].map((_, i) => (
@@ -47,7 +47,7 @@ export function DashboardSkeleton() {
 			{/* Two Column Layout */}
 			<div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
 				{/* Top Pages */}
-				<div className="bg-white border border-gray-200 rounded-lg p-4">
+				<div className="bg-surface border border-gray-200 rounded-lg p-4">
 					<div className="h-6 w-24 bg-gray-200 rounded mb-4" />
 					<div className="space-y-3">
 						{[...Array(5)].map((_, i) => (
@@ -68,7 +68,7 @@ export function DashboardSkeleton() {
 				</div>
 
 				{/* Engagement */}
-				<div className="bg-white border border-gray-200 rounded-lg p-4">
+				<div className="bg-surface border border-gray-200 rounded-lg p-4">
 					<div className="h-6 w-28 bg-gray-200 rounded mb-4" />
 					<div className="mb-4">
 						<div className="h-4 w-24 bg-gray-200 rounded mb-2" />
@@ -104,7 +104,7 @@ export function DashboardSkeleton() {
 			{/* Bottom Row */}
 			<div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
 				{/* Referrers */}
-				<div className="bg-white border border-gray-200 rounded-lg p-4">
+				<div className="bg-surface border border-gray-200 rounded-lg p-4">
 					<div className="h-6 w-32 bg-gray-200 rounded mb-4" />
 					<div className="space-y-2">
 						{[...Array(4)].map((_, i) => (
@@ -117,7 +117,7 @@ export function DashboardSkeleton() {
 				</div>
 
 				{/* Locales */}
-				<div className="bg-white border border-gray-200 rounded-lg p-4">
+				<div className="bg-surface border border-gray-200 rounded-lg p-4">
 					<div className="h-6 w-20 bg-gray-200 rounded mb-4" />
 					<div className="space-y-2">
 						{[...Array(3)].map((_, i) => (

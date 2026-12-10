@@ -46,7 +46,7 @@ export default function CreateExperimentPage() {
 	}
 
 	return (
-		<div className="h-full flex flex-col bg-white">
+		<div className="h-full flex flex-col bg-surface">
 			<CreateExperimentModal
 				experimentKey={props.experimentKey}
 				postHogProjectId={props.postHogProjectId}

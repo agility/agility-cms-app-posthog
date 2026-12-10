@@ -94,7 +94,7 @@ const Page = () => {
 						'flex-1 rounded px-2 py-1.5 text-xs font-medium transition-all',
 						'focus:outline-none',
 						selected
-							? 'bg-white shadow-sm text-indigo-700'
+							? 'bg-surface shadow-sm text-indigo-700'
 							: 'text-gray-600 hover:text-gray-800'
 					)}>
 						Analytics
@@ -103,7 +103,7 @@ const Page = () => {
 						'flex-1 rounded px-2 py-1.5 text-xs font-medium transition-all',
 						'focus:outline-none',
 						selected
-							? 'bg-white shadow-sm text-indigo-700'
+							? 'bg-surface shadow-sm text-indigo-700'
 							: 'text-gray-600 hover:text-gray-800',
 						!hasExperiment && 'opacity-50'
 					)}>

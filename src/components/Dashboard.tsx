@@ -331,7 +331,7 @@ export function Dashboard({ postHogAPIKey, postHogProjectId }: DashboardProps) {
 
 			{/* Page Views Trend */}
 			{stats.pageViewsTrend.length > 0 && (
-				<div className="bg-white border border-gray-200 rounded-lg p-4">
+				<div className="bg-surface border border-gray-200 rounded-lg p-4">
 					<h2 className="text-lg font-semibold text-gray-900 mb-4">Page Views Over Time</h2>
 					<div className="h-48 flex items-end gap-1">
 						{stats.pageViewsTrend.map((day, idx) => (
@@ -341,7 +341,7 @@ export function Dashboard({ postHogAPIKey, postHogProjectId }: DashboardProps) {
 										className="w-full bg-indigo-500 rounded-t transition-all hover:bg-indigo-600"
 										style={{ height: `${(day.views / maxTrendViews) * 160}px`, minHeight: '4px' }}
 									/>
-									<div className="absolute bottom-full mb-1 left-1/2 -translate-x-1/2 hidden group-hover:block bg-gray-900 text-white text-xs px-2 py-1 rounded whitespace-nowrap z-10">
+									<div className="absolute bottom-full mb-1 left-1/2 -translate-x-1/2 hidden group-hover:block bg-tooltip text-white text-xs px-2 py-1 rounded whitespace-nowrap z-10">
 										{day.views.toLocaleString()} views
 										<br />
 										{formatDate(day.date)}
@@ -361,7 +361,7 @@ export function Dashboard({ postHogAPIKey, postHogProjectId }: DashboardProps) {
 			<div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
 				{/* Top Pages */}
 				{stats.topPages.length > 0 && (
-					<div className="bg-white border border-gray-200 rounded-lg p-4">
+					<div className="bg-surface border border-gray-200 rounded-lg p-4">
 						<h2 className="text-lg font-semibold text-gray-900 mb-4">Top Pages</h2>
 						<div className="space-y-3">
 							{stats.topPages.map((page, idx) => (
@@ -387,7 +387,7 @@ export function Dashboard({ postHogAPIKey, postHogProjectId }: DashboardProps) {
 				)}
 
 				{/* Engagement Metrics */}
-				<div className="bg-white border border-gray-200 rounded-lg p-4">
+				<div className="bg-surface border border-gray-200 rounded-lg p-4">
 					<h2 className="text-lg font-semibold text-gray-900 mb-4">Engagement</h2>
 
 					{/* Scroll Distribution */}
@@ -430,7 +430,7 @@ export function Dashboard({ postHogAPIKey, postHogProjectId }: DashboardProps) {
 			<div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
 				{/* Top Referrers */}
 				{stats.topReferrers.length > 0 && (
-					<div className="bg-white border border-gray-200 rounded-lg p-4">
+					<div className="bg-surface border border-gray-200 rounded-lg p-4">
 						<h2 className="text-lg font-semibold text-gray-900 mb-4">Top Referrers</h2>
 						<div className="space-y-2">
 							{stats.topReferrers.map((item, idx) => (
@@ -449,7 +449,7 @@ export function Dashboard({ postHogAPIKey, postHogProjectId }: DashboardProps) {
 
 				{/* Locale Distribution */}
 				{stats.localeDistribution.length > 0 && (
-					<div className="bg-white border border-gray-200 rounded-lg p-4">
+					<div className="bg-surface border border-gray-200 rounded-lg p-4">
 						<h2 className="text-lg font-semibold text-gray-900 mb-4">Locales</h2>
 						<div className="space-y-2">
 							{stats.localeDistribution.map((item, idx) => (
@@ -490,7 +490,7 @@ export function Dashboard({ postHogAPIKey, postHogProjectId }: DashboardProps) {
 
 function StatCard({ label, value, icon }: { label: string; value: string; icon: React.ReactNode }) {
 	return (
-		<div className="bg-white border border-gray-200 rounded-lg p-4">
+		<div className="bg-surface border border-gray-200 rounded-lg p-4">
 			<div className="flex items-center gap-2 text-gray-400 mb-2">
 				{icon}
 				<span className="text-sm text-gray-600">{label}</span>
